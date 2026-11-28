@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataNusa — Portal Statistik Indonesia</title>
+<meta name="description" content="Portal statistik Indonesia: penduduk, ekonomi, ketenagakerjaan, harga, dan daerah. Angka resmi Badan Pusat Statistik (BPS) dengan sumber dan tahun.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#beranda"><span class="brand-mark">DN</span><span class="brand-name">DataNusa</span><span class="brand-sub">Portal Statistik Indonesia</span></a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#beranda" data-route="beranda">Beranda</a>
+      <a href="#penduduk" data-route="penduduk">Penduduk</a>
+      <a href="#ekonomi" data-route="ekonomi">Ekonomi</a>
+      <a href="#tenaga" data-route="tenaga">Ketenagakerjaan</a>
+      <a href="#harga" data-route="harga">Harga</a>
+      <a href="#daerah" data-route="daerah">Daerah</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>DataNusa</strong> adalah situs statistik independen — bukan situs resmi Badan Pusat Statistik.
+    Semua angka di halaman ini dikutip dari publikasi <strong>Badan Pusat Statistik (BPS)</strong>;
+    setiap angka diberi sumber dan tahunnya. Angka yang dibulatkan diberi label "dibulatkan".</p>
+    <p>Diperbarui November 2026 · DataNusa · dibuat untuk warga yang butuh angka Indonesia yang bisa dicek.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
